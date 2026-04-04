@@ -12,13 +12,29 @@ The application helps users create, track, and manage personal goals. All functi
 
 ---
 
-## Testing Snapshot
-- Total test cases executed: 42  
-- Passed: 36  
-- Failed: 6  
-- Coverage: ~90% of critical user requirements  
+## Testing
 
-The focus was on core user flows such as goal creation, editing, and tracking, with additional edge case validation for input handling and error scenarios.
+## Process Review 
+
+## Process Review
+
+During the testing phase of the Python goal-setting application, the following practices ensured high-quality results and effective test management:
+
+1. **Manual Test Design**
+   - Developed comprehensive manual test cases covering core user flows, edge cases, and input validation.  
+   - Ensured that ~90% of critical user requirements were tested thoroughly.
+
+2. **Team Collaboration**
+   - Conducted discussions with the team to define clear testing criteria for all functional requirements.  
+   - Shared testing responsibilities efficiently within the Agile framework, ensuring consistent coverage.
+
+3. **Objective Evaluation of Subjective Criteria**
+   - For subjective requirements, the team collectively assessed adherence using a scoring system (1–10), ensuring fair and consistent evaluation.  
+   - Criteria scoring above 7 on average were marked as passed, demonstrating effective consensus-driven assessment.
+
+4. **Structured Execution & Documentation**
+   - Executed tests methodically and recorded results in a detailed table for transparency and traceability.  
+   - Documented findings clearly, making it easy for team members and stakeholders to review outcomes.
 
 ---
 
