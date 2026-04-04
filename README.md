@@ -12,11 +12,7 @@ The application helps users create, track, and manage personal goals. All functi
 
 ---
 
-## Testing
-
-## Process Review 
-
-## Process Review
+## Test Process Review
 
 During the testing phase of the Python goal-setting application, the following practices ensured high-quality results and effective test management:
 
