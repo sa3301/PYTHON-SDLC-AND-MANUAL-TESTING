@@ -1,8 +1,3 @@
-# PYTHON-SDLC-AND-MANUAL-TESTING
-
-This repository contains a project developed as part of a team. Due to confidentiality and ownership agreements, I’m unable to share the full source code publicly.
-
-
 # Python Goal-Setting App – Manual Testing Documentation
 
 ## Overview
